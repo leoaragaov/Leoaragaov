@@ -1,5 +1,3 @@
-# Leonardo-Arag-o-Vieira
-
 <h1 align="center">Olá, eu sou o Leonardo Aragão 👋</h1>
 <h3 align="center">QA & Automation Developer | Python | Playwright | Low-code (Lovable) & Supabase</h3>
 <p align="center">
@@ -9,6 +7,12 @@
   <img src="https://img.shields.io/badge/Localização-Maceió%2C%20AL-lightgrey?style=flat-square" />
 </p>
 
+
+💼 Atualmente: QA na Dataward, atuando nos testes do produto CitSec (citsec.com.br) · 🎓 Cursando QA Fundamentos e Prática (OxeTech Lab — SECTI-AL/MCTI)
+
+
+
+
 🧪 Sobre mim
 
 Profissional de tecnologia focado em Quality Assurance e Automação, com sólida base técnica para transformar processos manuais em fluxos digitais eficientes e confiáveis. Atuo com testes manuais, criação de casos de teste, automação com Python/Playwright e desenvolvimento de soluções que aceleram a entrega de produtos com qualidade.
@@ -16,8 +20,6 @@ Profissional de tecnologia focado em Quality Assurance e Automação, com sólid
 Estou em transição de carreira consolidada, unindo experiência prática em ambientes de produção com formação técnica contínua em QA, buscando oportunidades para atuar como Analista/Estagiário de QA.
 
 
-🔭 Atualmente atuando como Estagiário de QA na Dataward
-🎓 Cursando QA Fundamentos e Prática — OxeTech Lab (SECTI-AL / MCTI)
 🐍 Automatizando processos e testes com Python + Playwright + Pandas
 📍 Maceió, AL - Brasil
 📫 Contato: vieiraragaoleo@gmail.com | (82) 9 8233-2546
@@ -43,8 +45,9 @@ Git · GitHub · Trello · Google Sheets · Integração de APIs (Gemini)
 
 💼 Experiência Profissional
 
-QA Intern — Dataward (atuando como QA para o cliente CitSec — citsec.com.br)
-Jan/2026 – Atual
+🟢 QA Intern — Dataward ATUAL
+
+📅 Jan/2026 – Atual · Cliente atendido: CitSec (citsec.com.br)
 
 
 Execução de testes manuais e criação de casos de teste com base em requisitos de negócio.
@@ -53,17 +56,20 @@ Validação de funcionalidades e fluxos críticos para garantir a estabilidade d
 Criação da QualiDocs, base de documentação de QA utilizada nos processos de teste do produto CitSec.
 
 
-Assistente Administrativo/Financeiro & Automação — Artsy Objeto
-Ago/2025 – Atual
+🟢 Assistente Administrativo/Financeiro & Automação — Artsy Objeto ATUAL
+
+📅 Ago/2025 – Atual
 
 
 Desenvolvimento de automações em Python (Playwright + Pandas) para migração e padronização de dados entre sistemas internos.
 Apoio na implantação de novos sistemas de gestão e controle de dados financeiros.
 Emissão de notas fiscais e conciliação bancária.
+Criador do TrackPanel, sistema de rastreamento logístico usado internamente pela empresa (detalhes na seção de Projetos).
 
 
-Assistente Administrativo/Financeiro — Mandala Promoção e Marketing Ltda
-Jul/2022 – Jul/2024
+⚪ Assistente Administrativo/Financeiro — Mandala Promoção e Marketing Ltda
+
+📅 Jul/2022 – Jul/2024
 
 
 Controle de contas a pagar/receber e conciliação bancária.
