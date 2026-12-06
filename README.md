@@ -41,10 +41,10 @@ Profissional de tecnologia focado em **Quality Assurance e Automação**, transf
 `Python` · `Playwright` · `Selenium` · `Pandas` · `PyAutoGUI` · `RPA`
 
 **Desenvolvimento & Cloud**
-`React 19` · `TypeScript` · `TanStack Start` · `Vite` · `Tailwind` · `Supabase` · `PostgreSQL` · `Cloudflare Workers` · `Lovable`
+`React 19` · `TypeScript` · `TanStack Start` · `Vite` · `Tailwind` · `Supabase` · `PostgreSQL` · `Bun` · `Hono` · `Cloudflare Workers` · `Render` · `Lovable`
 
 **Ferramentas**
-`Git` · `GitHub` · `Trello` · `Google Sheets` · `Integração de APIs (Gemini)`
+`Git` · `GitHub` · `Trello` · `Google Sheets` · `Integração de APIs (Gemini, Claude, WhatsApp Cloud API)`
 
 ---
 
@@ -72,6 +72,10 @@ Profissional de tecnologia focado em **Quality Assurance e Automação**, transf
 ---
 
 ### 🚀 Projetos em Destaque
+
+#### 💬 [Atendente virtual no WhatsApp com IA — Pier Zero8](https://github.com/leoaragaov/portfolio-atendente-whatsapp-ia) `EM PRODUÇÃO`
+Sistema real para bar e restaurante com duas unidades em Alagoas, feito do contrato ao lançamento em **17 dias**. Robô no WhatsApp com IA (Claude) que **responde dúvidas, faz reservas de mesa, manda o mapa com as mesas livres** e passa a conversa para a equipe quando precisa; **app da equipe (PWA)** com reservas, mapa de mesas, conversas e avisos no celular; e **relatórios semanais automáticos** em PDF. Resposta em ~2 s e ~51 min por dia poupados da atendente.
+`TypeScript` `Bun` `Hono` `PostgreSQL` `Claude API` `WhatsApp Cloud API` `PWA`
 
 #### 🛡️ [QualiDocs — Test Management System](https://qualidocs.lovable.app) `PROJETO PRINCIPAL`
 Plataforma web bilíngue (PT/EN) para gerenciamento de todo o ciclo de QA: **planejamento, histórias de usuário, casos de teste, execução, defeitos, matriz de rastreabilidade, auditoria e conformidade LGPD**. Cobre Test Planning, Test Design, Test Execution, Defect Management e Dashboard com exportação XLSX/PDF.
