@@ -77,6 +77,17 @@ Profissional de tecnologia focado em **Quality Assurance e Automação**, transf
 Sistema real para bar e restaurante com duas unidades em Alagoas, feito do contrato ao lançamento em **17 dias**. Robô no WhatsApp com IA (Claude) que **responde dúvidas, faz reservas de mesa, manda o mapa com as mesas livres** e passa a conversa para a equipe quando precisa; **app da equipe (PWA)** com reservas, mapa de mesas, conversas e avisos no celular; e **relatórios semanais automáticos** em PDF. Resposta em ~2 s e ~51 min por dia poupados da atendente.
 `TypeScript` `Bun` `Hono` `PostgreSQL` `Claude API` `WhatsApp Cloud API` `PWA`
 
+#### 🏗️ [SS Comercial — Loja virtual e painel de gestão](https://github.com/leoaragaov/sscomercial-portfolio) `EM PRODUÇÃO`
+Plataforma de vendas on-line de uma loja de materiais de construção em Maceió, no ar em **[sscomercial.com](https://sscomercial.com)**.
+- **Loja virtual:** catálogo, carrinho e checkout com **finalização pelo WhatsApp**.
+- **Campanhas sazonais**, como a Black Friday, que mudam o visual, os preços e as formas de pagamento do site.
+- **Frete por bairro calculado no servidor.**
+- **Painel administrativo:** pedidos, entregas por motorista, financeiro, clientes (com aniversariantes e mensagem pronta), e-mail da empresa, notificações push e **histórico de alterações que não pode ser apagado**.
+- **Segurança revisada pelo OWASP Top 10:** RLS no banco, preços recalculados no servidor e auditoria.
+- **Mais de 460 testes automatizados.**
+
+`React` `TypeScript` `Vite` `Tailwind` `Supabase` `PostgreSQL` `PHP` `Vitest`
+
 #### 🛡️ [QualiDocs — Test Management System](https://qualidocs.lovable.app) `PROJETO PRINCIPAL`
 Plataforma web bilíngue (PT/EN) para gerenciamento de todo o ciclo de QA: **planejamento, histórias de usuário, casos de teste, execução, defeitos, matriz de rastreabilidade, auditoria e conformidade LGPD**. Cobre Test Planning, Test Design, Test Execution, Defect Management e Dashboard com exportação XLSX/PDF.
 `React 19` `TanStack Start` `TypeScript` `Tailwind v4` `Supabase` `Cloudflare Workers` `Zod`
