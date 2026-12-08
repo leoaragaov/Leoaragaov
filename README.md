@@ -17,7 +17,7 @@
 
 ---
 
-> 💼 **Atualmente:** desenvolvo automações e sistemas internos na **Artsy Objeto** e sistemas sob medida em produção para clientes (**SS Comercial**, **Pier Zero8**) · 🎓 Cursando **QA Fundamentos e Prática** (OxeTech Lab — SECTI-AL / MCTI).
+> 💼 **Atualmente:** desenvolvi e mantenho o **ERP da Artsy Objeto** (em produção), além de automações internas, e sistemas sob medida em produção para clientes (**SS Comercial**, **Pier Zero8**) · 🎓 Cursando **QA Fundamentos e Prática** (OxeTech Lab — SECTI-AL / MCTI).
 
 ---
 
@@ -55,6 +55,7 @@ Profissional de tecnologia focado em **Quality Assurance e Automação**, transf
 - Desenvolvimento de automações em Python (Playwright + Pandas) para migração e padronização de dados entre sistemas internos.
 - Apoio na implantação de novos sistemas de gestão e controle financeiro.
 - Emissão de notas fiscais e conciliação bancária.
+- Criador do **artsy.finance**, ERP sob medida da empresa (vendas, produção, estoque, financeiro e fiscal), em produção e em uso diário pela equipe.
 - Criador do **TrackPanel**, sistema de rastreamento logístico usado internamente pela empresa.
 
 #### ⚪ QA Intern — **Dataward**
@@ -72,6 +73,18 @@ Profissional de tecnologia focado em **Quality Assurance e Automação**, transf
 ---
 
 ### 🚀 Projetos em Destaque
+
+#### 🏭 [artsy.finance — ERP sob medida para indústria de decoração](https://github.com/leoaragaov/artsy-portfolio) `EM PRODUÇÃO`
+Sistema de gestão completo da **Artsy Objeto**, feito por mim do zero e em uso diário pela equipe de vendas, produção, financeiro e administração.
+- **Vendas:** orçamentos, ordens de serviço, clientes, arquitetos e relatório de vendas.
+- **Produção:** etapas da OS do pedido à entrega, com etiquetas de envio.
+- **Estoque e produtos**, com cadastro e custos.
+- **Financeiro:** contas a pagar e a receber, fluxo de caixa, DRE e **conciliação bancária** com importação de extratos.
+- **Fiscal:** emissão de **NF-e e NFS-e Nacional** integrada à Focus NFe.
+- **Perfis de acesso** por cargo e **segurança revisada pelo OWASP Top 10** (senhas Argon2id, sessões protegidas, cofre de segredos criptografado, auditoria).
+- **Cerca de 55 mil linhas** e **7 integrações** (Focus NFe, Banco do Brasil, Pagar.me, Rede, impressoras HP Latex e outras).
+
+`TypeScript` `Bun` `Deno` `PostgreSQL` `Supabase` `Cloudflare Workers` `PWA`
 
 #### 💬 [Atendente virtual no WhatsApp com IA — Pier Zero8](https://github.com/leoaragaov/portfolio-atendente-whatsapp-ia) `EM PRODUÇÃO`
 Sistema real para bar e restaurante com duas unidades em Alagoas, feito do contrato ao lançamento em **17 dias**. Robô no WhatsApp com IA (Claude) que **responde dúvidas, faz reservas de mesa, manda o mapa com as mesas livres** e passa a conversa para a equipe quando precisa; **app da equipe (PWA)** com reservas, mapa de mesas, conversas e avisos no celular; e **relatórios semanais automáticos** em PDF. Resposta em ~2 s e ~51 min por dia poupados da atendente.
@@ -139,3 +152,4 @@ Estou aberto a oportunidades em **Quality Assurance & Automação**. Sinta-se à
   <img src="https://github-readme-stats.vercel.app/api?username=leoaragaov&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" height="160" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=leoaragaov&layout=compact&hide_border=true&theme=tokyonight" height="160" />
 </p>
+
