@@ -17,7 +17,7 @@
 
 ---
 
-> 💼 **Atualmente:** QA na **Dataward**, atuando nos testes manuais e automatizados do produto **[CitSec](https://www.citsec.com.br)** · também desenvolvo automações e sistemas internos na **Artsy Objeto** · 🎓 Cursando **QA Fundamentos e Prática** (OxeTech Lab — SECTI-AL / MCTI).
+> 💼 **Atualmente:** desenvolvo automações e sistemas internos na **Artsy Objeto** e sistemas sob medida em produção para clientes (**SS Comercial**, **Pier Zero8**) · 🎓 Cursando **QA Fundamentos e Prática** (OxeTech Lab — SECTI-AL / MCTI).
 
 ---
 
@@ -50,19 +50,19 @@ Profissional de tecnologia focado em **Quality Assurance e Automação**, transf
 
 ### 💼 Experiência Profissional
 
-#### 🟢 QA Intern — **Dataward** `ATUAL`
-📅 Jan/2026 – Atual · Cliente atendido: **CitSec** ([citsec.com.br](https://www.citsec.com.br))
-- Execução de testes manuais e criação de casos de teste com base em requisitos de negócio.
-- Registro e acompanhamento de bugs e melhorias junto ao time de desenvolvimento.
-- Validação de funcionalidades e fluxos críticos para garantir estabilidade do produto.
-- Idealizador do **QualiDocs**, plataforma de Test Management System hoje usada como projeto principal do portfólio.
-
 #### 🟢 Assistente Administrativo/Financeiro & Automação — **Artsy Objeto** `ATUAL`
 📅 Ago/2025 – Atual
 - Desenvolvimento de automações em Python (Playwright + Pandas) para migração e padronização de dados entre sistemas internos.
 - Apoio na implantação de novos sistemas de gestão e controle financeiro.
 - Emissão de notas fiscais e conciliação bancária.
 - Criador do **TrackPanel**, sistema de rastreamento logístico usado internamente pela empresa.
+
+#### ⚪ QA Intern — **Dataward**
+📅 Jan/2026 – Set/2026 (9 meses) · Cliente atendido: **CitSec** ([citsec.com.br](https://www.citsec.com.br))
+- Execução de testes manuais e criação de casos de teste com base em requisitos de negócio.
+- Registro e acompanhamento de bugs e melhorias junto ao time de desenvolvimento.
+- Validação de funcionalidades e fluxos críticos para garantir estabilidade do produto.
+- Idealizador do **QualiDocs**, plataforma de Test Management System hoje usada como projeto principal do portfólio.
 
 #### ⚪ Assistente Administrativo/Financeiro — Mandala Promoção e Marketing Ltda
 📅 Jul/2022 – Jul/2024
