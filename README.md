@@ -79,7 +79,9 @@ Sistema de gestão completo da **Artsy Objeto**, feito por mim do zero e em uso 
 - **Vendas:** orçamentos, ordens de serviço, clientes, arquitetos e relatório de vendas.
 - **Produção:** etapas da OS do pedido à entrega, com etiquetas de envio.
 - **Estoque e produtos**, com cadastro e custos.
-- **Financeiro:** contas a pagar e a receber, fluxo de caixa, DRE e **conciliação bancária** com importação de extratos.
+- **Financeiro:** contas a pagar e a receber, fluxo de caixa e DRE.
+- 🏦 **Integração bancária somente de consulta:** o extrato do **Banco do Brasil** chega pela **API oficial** a cada 30 minutos, com OAuth 2.0 de escopo só de leitura e certificado digital A1 via **mTLS**. O sistema **não faz pagamentos, PIX nem transferências**. O Itaú entra por arquivo de extrato e a Rede é lida do portal, também só leitura.
+- **Conciliação bancária automática:** cada lançamento é cruzado com vendas, parcelas de cartão e despesas. O sistema só liga sozinho quando o par é único e há evidência forte. O resto vira sugestão para uma pessoa confirmar.
 - **Fiscal:** emissão de **NF-e e NFS-e Nacional** integrada à Focus NFe.
 - **Perfis de acesso** por cargo e **segurança revisada pelo OWASP Top 10** (senhas Argon2id, sessões protegidas, cofre de segredos criptografado, auditoria).
 - **Cerca de 55 mil linhas** e **7 integrações** (Focus NFe, Banco do Brasil, Pagar.me, Rede, impressoras HP Latex e outras).
