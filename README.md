@@ -17,7 +17,7 @@
 
 ---
 
-> 💼 **Atualmente:** criei e mantenho o **[EvoluiClin](https://evoluiclin.com.br)**, SaaS próprio de gestão para clínicas (em produção), desenvolvi e mantenho o **ERP da Artsy Objeto** (em produção), além de automações internas, e sistemas sob medida em produção para clientes (**SS Comercial**, **Pier Zero8**, **Uni-Duni-Tê — Núcleo Terapêutico**) · 🎓 Cursando **QA Fundamentos e Prática** (OxeTech Lab — SECTI-AL / MCTI).
+> 💼 **Atualmente:** criei e mantenho o **[EvoluiClin](https://evoluiclin.com.br)**, SaaS próprio de gestão para clínicas (em produção), desenvolvi e mantenho o **ERP da Artsy Objeto** (em produção), além de automações internas, e sistemas sob medida em produção para clientes (**SS Comercial**, **Pier Zero8**, **Uni-Duni-Tê — Núcleo Terapêutico**) · 🎓 Concluí **QA Fundamentos e Prática** (OxeTech Lab — SECTI-AL / MCTI).
 
 ---
 
@@ -159,7 +159,7 @@ Robô em Python/Playwright para cadastro massivo de produtos, eliminando erros d
 
 ### 🎓 Formação & Certificações
 
-- **QA Fundamentos e Prática** — OxeTech Lab (SECTI-AL / MCTI) — *Em andamento*, turma Noite
+- **QA Fundamentos e Prática** — OxeTech Lab (SECTI-AL / MCTI) (2026 — Concluído)
 - **Como dominar a qualidade do Software do início ao fim** — Udemy (2026 — Concluído)
 - **Lógica de Programação com Python** — Udemy (2025 — Em andamento)
 - **Automação com Python (Playwright e Pandas)** — Projetos Práticos
