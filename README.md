@@ -17,7 +17,7 @@
 
 ---
 
-> 💼 **Atualmente:** desenvolvi e mantenho o **ERP da Artsy Objeto** (em produção), além de automações internas, e sistemas sob medida em produção para clientes (**SS Comercial**, **Pier Zero8**) · 🎓 Cursando **QA Fundamentos e Prática** (OxeTech Lab — SECTI-AL / MCTI).
+> 💼 **Atualmente:** desenvolvi e mantenho o **ERP da Artsy Objeto** (em produção), além de automações internas, e sistemas sob medida em produção para clientes (**SS Comercial**, **Pier Zero8**, **Uni-Duni-Tê — Núcleo Terapêutico**) · 🎓 Cursando **QA Fundamentos e Prática** (OxeTech Lab — SECTI-AL / MCTI).
 
 ---
 
@@ -92,6 +92,17 @@ Sistema de gestão completo da **Artsy Objeto**, feito por mim do zero e em uso 
 - **Cerca de 55 mil linhas** e **7 integrações** (Focus NFe, Banco do Brasil, Pagar.me, Rede, impressoras HP Latex e outras).
 
 `TypeScript` `Bun` `Deno` `PostgreSQL` `Supabase` `Cloudflare Workers` `PWA`
+
+#### 🧸 [Uni-Duni-Tê — Gestão para clínica de terapias infantis](https://github.com/leoaragaov/uni-duni-te-portfolio) `EM PRODUÇÃO`
+Sistema sob medida do **Uni-Duni-Tê — Núcleo Terapêutico**, clínica multiprofissional de terapias infantis em Maceió. Está no ar e em **uso diário** por direção, recepção, terapeutas e prestadores de serviço.
+- **Agenda** com sessões recorrentes, salas, reposições e aviso de evoluções pendentes.
+- **Prontuário eletrônico:** anamnese, avaliações, evoluções e planos terapêuticos, com histórico de versões e **sigilo da Psicologia** (o conteúdo fica restrito à autora).
+- **Relatórios e laudos** com editor de texto, assinatura do profissional e exportação em PDF e Word.
+- **Financeiro e fiscal:** contas a receber e a pagar, despesas por profissional e **demonstrativo para nota fiscal** gerado a partir da agenda.
+- **Pré-cadastro por link** para as famílias e **LGPD** (consentimentos e direitos do titular).
+- **Perfis e permissões por módulo**, Row Level Security, trilhas de auditoria e **segurança revisada pelo OWASP Top 10**.
+
+`React 19` `TanStack Start` `TypeScript` `Supabase` `PostgreSQL` `Cloudflare Workers` `Playwright` `PWA`
 
 #### 💬 [Atendente virtual no WhatsApp com IA — Pier Zero8](https://github.com/leoaragaov/portfolio-atendente-whatsapp-ia) `EM PRODUÇÃO`
 Sistema real para bar e restaurante com duas unidades em Alagoas, feito do contrato ao lançamento em **17 dias**. Robô no WhatsApp com IA (Claude) que **responde dúvidas, faz reservas de mesa, manda o mapa com as mesas livres** e passa a conversa para a equipe quando precisa; **app da equipe (PWA)** com reservas, mapa de mesas, conversas e avisos no celular; e **relatórios semanais automáticos** em PDF. Resposta em ~2 s e ~51 min por dia poupados da atendente.
