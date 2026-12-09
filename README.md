@@ -17,7 +17,7 @@
 
 ---
 
-> 💼 **Atualmente:** desenvolvi e mantenho o **ERP da Artsy Objeto** (em produção), além de automações internas, e sistemas sob medida em produção para clientes (**SS Comercial**, **Pier Zero8**, **Uni-Duni-Tê — Núcleo Terapêutico**) · 🎓 Cursando **QA Fundamentos e Prática** (OxeTech Lab — SECTI-AL / MCTI).
+> 💼 **Atualmente:** criei e mantenho o **[EvoluiClin](https://evoluiclin.com.br)**, SaaS próprio de gestão para clínicas (em produção), desenvolvi e mantenho o **ERP da Artsy Objeto** (em produção), além de automações internas, e sistemas sob medida em produção para clientes (**SS Comercial**, **Pier Zero8**, **Uni-Duni-Tê — Núcleo Terapêutico**) · 🎓 Cursando **QA Fundamentos e Prática** (OxeTech Lab — SECTI-AL / MCTI).
 
 ---
 
@@ -41,7 +41,7 @@ Profissional de tecnologia focado em **Quality Assurance e Automação**, transf
 `Python` · `Playwright` · `Selenium` · `Pandas` · `PyAutoGUI` · `RPA`
 
 **Desenvolvimento & Cloud**
-`React 19` · `TypeScript` · `TanStack Start` · `Vite` · `Tailwind` · `Supabase` · `PostgreSQL` · `Bun` · `Hono` · `Cloudflare Workers` · `Render` · `Lovable`
+`React 19` · `TypeScript` · `TanStack Start` · `Vite` · `Tailwind` · `Supabase` · `PostgreSQL` · `Drizzle ORM` · `Bun` · `Hono` · `Cloudflare Workers` · `Render` · `Lovable`
 
 **Ferramentas**
 `Git` · `GitHub` · `Trello` · `Google Sheets` · `Integração de APIs (Gemini, Claude, WhatsApp Cloud API)`
@@ -73,6 +73,18 @@ Profissional de tecnologia focado em **Quality Assurance e Automação**, transf
 ---
 
 ### 🚀 Projetos em Destaque
+
+#### 🩺 [EvoluiClin — Gestão clínica com segurança de verdade](https://github.com/leoaragaov/EvoluiClin---Portif-lio) `EM PRODUÇÃO` `PRODUTO PRÓPRIO`
+SaaS de agenda, prontuário eletrônico e financeiro para clínicas multiprofissionais e profissionais autônomos da saúde (fonoaudiologia, psicologia, terapia ocupacional e outras áreas), no ar em **[evoluiclin.com.br](https://evoluiclin.com.br)** e em uso por clínicas reais.
+- **Agenda da equipe** com sessões recorrentes, salas, faltas e reposições.
+- **Prontuário eletrônico imutável:** evolução finalizada não é alterada; correções entram como adendo, com histórico de versões.
+- **Sigilo da Psicologia aplicado pelo servidor:** nem a gestora da clínica lê o registro de outro profissional.
+- **Financeiro e fiscal:** contas a receber e a pagar, DRE, demonstrativo para nota fiscal, guias **TISS em XML** (padrão ANS) e relatórios em PDF/Word/Excel com o papel timbrado da clínica.
+- **Assinatura pelo Mercado Pago** (Pix, cartão e boleto) e cadastro com teste grátis.
+- **Segurança revisada pelo OWASP Top 10:** isolamento total entre clínicas, política de scripts (CSP) com *nonce* por página, sessão em cookie HttpOnly, bloqueio por tentativas de login, proteção CSRF e trilha de auditoria de quem abriu cada prontuário.
+- **LGPD:** papéis de controlador e operador definidos e canal para os direitos do titular.
+
+`React 19` `TanStack Start` `TypeScript` `PostgreSQL` `Drizzle ORM` `Cloudflare Workers` `Mercado Pago` `Playwright`
 
 #### 🏭 [artsy.finance — ERP sob medida para indústria de decoração](https://github.com/leoaragaov/artsy-portfolio) `EM PRODUÇÃO`
 Sistema de gestão completo da **Artsy Objeto**, feito por mim do zero e em uso diário pela equipe de vendas, produção, financeiro e administração.
