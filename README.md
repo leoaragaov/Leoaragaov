@@ -179,7 +179,3 @@ Estou aberto a oportunidades em **Quality Assurance & Automação**. Sinta-se à
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=leoaragaov&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=leoaragaov&layout=compact&hide_border=true&theme=tokyonight" height="160" />
-</p>
-
