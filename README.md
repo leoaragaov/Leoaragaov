@@ -38,7 +38,7 @@ Profissional de tecnologia focado em **Quality Assurance e Automação**, transf
 `Testes Manuais` · `Test Design` · `Casos de Teste` · `Gestão de Bugs` · `Matriz de Rastreabilidade` · `Testes E2E` · `LGPD`
 
 **Automação & Linguagens**
-`Python` · `Playwright` · `Selenium` · `Pandas` · `PyAutoGUI` · `RPA`
+`Python` · `Playwright` · `Pandas` · `PyAutoGUI` · `RPA`
 
 **Desenvolvimento & Cloud**
 `React 19` · `TypeScript` · `TanStack Start` · `Vite` · `Tailwind` · `Supabase` · `PostgreSQL` · `Drizzle ORM` · `Bun` · `Hono` · `Cloudflare Workers` · `Render` · `Lovable`
@@ -134,6 +134,10 @@ Plataforma de vendas on-line de uma loja de materiais de construção em Maceió
 #### 🛡️ [QualiDocs — Test Management System](https://qualidocs.lovable.app) `PROJETO PRINCIPAL`
 Plataforma web bilíngue (PT/EN) para gerenciamento de todo o ciclo de QA: **planejamento, histórias de usuário, casos de teste, execução, defeitos, matriz de rastreabilidade, auditoria e conformidade LGPD**. Cobre Test Planning, Test Design, Test Execution, Defect Management e Dashboard com exportação XLSX/PDF.
 `React 19` `TanStack Start` `TypeScript` `Tailwind v4` `Supabase` `Cloudflare Workers` `Zod`
+
+#### 🧪 [QA em sistema clínico — portfolio-qa-sistema-clinico](https://github.com/leoaragaov/portfolio-qa-sistema-clinico)
+Projeto de QA de um sistema clínico, do planejamento à execução: **plano de testes**, **93 casos de teste** e **matriz de rastreabilidade**. São **38 testes automatizados** (API + E2E em Python, com pytest e Playwright), rodando em CI no GitHub Actions. No caminho, reportei **15 defeitos**, sendo **4 críticos de segurança**.
+`Python` `pytest` `Playwright` `GitHub Actions`
 
 #### 📦 [TrackPanel](https://logisticopanel.lovable.app) — Rastreamento Logístico Multitransportadora (SaaS)
 Sistema Full Stack desenvolvido para a **Artsy Objeto**. Centraliza rastreamento de Correios, Azul Cargo, Jadlog e Total Express em um painel único com sincronização automática, timeline detalhada e personalização de temas. Em uso ativo pela empresa.
